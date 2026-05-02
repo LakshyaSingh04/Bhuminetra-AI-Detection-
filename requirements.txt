@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+tqdm
+torch==2.1.0 # optional later; not needed for baseline
+torchaudio # optional for real waveform loading
+pandas
